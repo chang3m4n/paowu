@@ -32,7 +32,7 @@ train_percent = 0.9
 #   指向VOC数据集所在的文件夹
 #   默认指向根目录下的VOC数据集
 # -------------------------------------------------------#
-VOCdevkit_path = 'trainingdata/12'
+VOCdevkit_path = 'trainingdata/14'
 
 VOCdevkit_sets = ['train', 'test']
 classes, _ = get_classes(classes_path)
