@@ -1,0 +1,37 @@
+<annotation verified="yes">
+    <folder>Annotation</folder>
+    <filename>dvSave-2025_01_10_14_39_34_dvs.mp4#t=6.64.jpg</filename>
+    <path>vott-PascalVOC-export/Annotations/dvSave-2025_01_10_14_39_34_dvs.mp4#t=6.64.jpg</path>
+    <source>
+        <database>Unknown</database>
+    </source>
+    <size>
+        <width>346</width>
+        <height>260</height>
+        <depth>3</depth>
+    </size>
+    <segmented>0</segmented>
+    <object>
+    <name>object</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+        <xmin>146.91166148620712</xmin>
+        <ymin>39.11416874172215</ymin>
+        <xmax>155.2490108837975</xmax>
+        <ymax>47.25467887257929</ymax>
+    </bndbox>
+</object><object>
+    <name>object</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+        <xmin>178.87151295962312</xmin>
+        <ymin>77.23558913118377</ymin>
+        <xmax>189.39244780811305</xmax>
+        <ymax>87.36159142213452</ymax>
+    </bndbox>
+</object>
+</annotation>

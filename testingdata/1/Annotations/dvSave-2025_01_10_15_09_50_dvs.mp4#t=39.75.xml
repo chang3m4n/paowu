@@ -1,0 +1,26 @@
+<annotation verified="yes">
+    <folder>Annotation</folder>
+    <filename>dvSave-2025_01_10_15_09_50_dvs.mp4#t=39.75.jpg</filename>
+    <path>paowu5-PascalVOC-export/Annotations/dvSave-2025_01_10_15_09_50_dvs.mp4#t=39.75.jpg</path>
+    <source>
+        <database>Unknown</database>
+    </source>
+    <size>
+        <width>346</width>
+        <height>260</height>
+        <depth>3</depth>
+    </size>
+    <segmented>0</segmented>
+    <object>
+    <name>object</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+        <xmin>198.13368244564217</xmin>
+        <ymin>187.58921491259383</ymin>
+        <xmax>215.5638358253726</xmax>
+        <ymax>206.37075718015666</ymax>
+    </bndbox>
+</object>
+</annotation>
